@@ -53,7 +53,8 @@
 				<!-- LOOP OVER THE TODOS IN $scope.todos -->
 				<div class="checkbox" ng-repeat="todo in todos">
 					<label>
-						<input ng-click="createTodo()">
+						<input ng-click="createTodo()"
+						onkeydown="if(event.key==='Enter'){createTodo();}">
 					</label>
 				</div>
 
